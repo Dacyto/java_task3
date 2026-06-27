@@ -1,4 +1,5 @@
 package patterns.adapter;
 
-public class USB {
+public interface USB {
+    void connectWithUSB();
 }

@@ -1,4 +1,5 @@
 package patterns.proxy;
 
-public class Image {
+public interface Image {
+    void display();
 }
