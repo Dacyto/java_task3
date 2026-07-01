@@ -1,4 +1,5 @@
 package patterns.adapter;
 
-public class TypeC {
+public interface TypeC {
+    void connectWithTypeC();
 }

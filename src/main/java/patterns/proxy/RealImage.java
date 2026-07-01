@@ -1,4 +1,19 @@
 package patterns.proxy;
 
-public class RealImage {
+public class RealImage implements Image {
+    private String fileName;
+
+    public RealImage(String fileName) {
+        this.fileName = fileName;
+        loadFromDisk();
+    }
+
+    private void loadFromDisk() {
+        System.out.println("Загрузка: " + fileName);
+    }
+
+    @Override
+    public void display() {
+        System.out.println("Отображение: " + fileName);
+    }
 }

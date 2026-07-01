@@ -1,4 +1,5 @@
 package patterns.chain;
 
-public class SupportLevel {
+public enum SupportLevel {
+    L1, L2, L3
 }

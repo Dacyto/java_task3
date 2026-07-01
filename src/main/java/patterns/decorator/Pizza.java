@@ -1,4 +1,6 @@
 package patterns.decorator;
 
-public class Pizza {
+public interface Pizza {
+    String getDescription();
+    double getCost();
 }

@@ -1,4 +1,5 @@
 package patterns.strategy;
 
-public class PaymentStrategy {
+public interface PaymentStrategy {
+    void pay(int amount);
 }
